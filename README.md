@@ -1,3 +1,4 @@
+#FREEMED
 # First Aid Kit & Emergency Companion App
 
 An offline-first emergency first-aid guidance app and physical kit management platform.
