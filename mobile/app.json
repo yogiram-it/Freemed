@@ -23,7 +23,15 @@
     },
     "plugins": [
       "expo-sqlite",
-      "expo-router"
+      "expo-router",
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow First Aid Companion to use your location to include coordinates in an emergency SOS message you choose to share."
+        }
+      ]
     ]
   }
 }

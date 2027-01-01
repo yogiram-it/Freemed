@@ -41,6 +41,18 @@ export default function RootLayout() {
             title: 'Incident Report',
           }} 
         />
+        <Stack.Screen 
+          name="sos/index" 
+          options={{ 
+            title: 'Silent SOS Assistance',
+          }} 
+        />
+        <Stack.Screen 
+          name="contacts/index" 
+          options={{ 
+            title: 'Emergency Contacts',
+          }} 
+        />
       </Stack>
     </>
   );
